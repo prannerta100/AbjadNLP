@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AbjadTranslit 2027, Shared Task 03 at AbjadNLP 2027: sentence-level transliteration between Arabizi and Arabic script using parallel text data.">
+  <meta name="description" content="AbjadTranslit 2027, Shared Task 03 at AbjadNLP 2027: sentence-level transliteration of Moroccan Darija between Arabizi and Arabic script, in two Kaggle subtasks. Registration is open.">
   <title>AbjadTranslit 2027 | AbjadNLP Shared Task 03</title>
   <link rel="icon" href="../organisers/logo.jpg" sizes="32x32">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -80,9 +80,38 @@
     .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     .footer a{color:#f2d399}
     .footer-links{display:flex;gap:20px;flex-wrap:wrap}
+    .btn.register,.btn.register-hero{display:inline-flex;align-items:center;gap:10px;transition:transform .17s ease,box-shadow .17s ease}
+    .btn.register-hero{padding:15px 28px;font-size:1rem;border-radius:12px;box-shadow:0 10px 28px rgba(212,173,97,.38);animation:regPulse 2.6s ease-in-out infinite}
+    .btn.register-hero:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(212,173,97,.5)}
+    @keyframes regPulse{0%,100%{box-shadow:0 10px 28px rgba(212,173,97,.38),0 0 0 0 rgba(212,173,97,.45)}50%{box-shadow:0 10px 28px rgba(212,173,97,.38),0 0 0 9px rgba(212,173,97,0)}}
+    .register-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin:6px 0 24px;padding:20px 22px;background:var(--sand);border:1px solid #ead9b4;border-left:5px solid var(--gold);border-radius:14px}
+    .register-cta strong{display:block;color:var(--deep);font-size:1.02rem}
+    .register-cta span{display:block;color:var(--muted);font-size:.86rem;margin-top:2px}
+    .register-cta .status-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2fa36b;margin-right:7px;box-shadow:0 0 0 3px rgba(47,163,107,.2)}
+    .btn.register{background:linear-gradient(135deg,#1f7a72,#14524d);color:#fff;padding:14px 24px;font-size:.98rem;border-radius:12px;box-shadow:0 8px 22px rgba(28,107,101,.32)}
+    .btn.register:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(28,107,101,.42)}
+    .btn.register:focus-visible,.btn.register-hero:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+    .task-link{display:inline-block;margin-top:16px;font-size:.88rem;font-weight:700}
+    .task-note{margin:18px 0 0;color:var(--muted);font-size:.9rem}
+    .data-note>div{flex:1;min-width:0}
+    .data-note h3{margin-bottom:8px}
+    .baselines{width:100%;border-collapse:collapse;margin-top:14px;background:#fff;border:1px solid #e5d8bc;border-radius:10px;font-size:.88rem}
+    .baselines th,.baselines td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+    .baselines tbody tr:last-child th,.baselines tbody tr:last-child td{border-bottom:0}
+    .baselines thead th{color:var(--deep);font-size:.8rem;line-height:1.4}
+    .baselines thead th span{font-weight:500;color:var(--muted)}
+    .baselines tbody th{color:var(--deep);font-weight:600}
+    .baselines td{color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+    .steps{margin:0 0 22px;padding-left:22px;color:var(--muted);font-size:.93rem}
+    .steps li{margin-bottom:8px}
+    .steps strong{color:var(--deep)}
+    .rules-note{background:#fff;border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:14px;padding:20px 22px}
+    .rules-note p{color:var(--muted);margin:0;font-size:.9rem}
+    code{font-size:.85em;background:var(--sand);padding:1px 6px;border-radius:5px}
+    .status-list dd a{font-weight:600}
     @media(max-width:860px){.hero-inner{grid-template-columns:1fr;gap:34px;padding-top:50px;padding-bottom:50px}.script-card{max-width:500px;width:100%}.participation-layout{grid-template-columns:1fr;gap:24px}.organisers{grid-template-columns:1fr 1fr}}
-    @media(max-width:640px){html{scroll-padding-top:140px}.container{padding-inline:20px}.site-nav{align-items:flex-start;flex-direction:column;gap:15px;padding-top:14px;padding-bottom:14px}.nav-links{gap:8px 22px}.section{padding:44px 0}.task-grid,.organisers{grid-template-columns:1fr}.task-card,.data-note{padding:23px}.data-note{gap:16px}.script-card{padding:22px}.status-list div{flex-direction:column;gap:4px}.status-list dd{text-align:left}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media(max-width:640px){html{scroll-padding-top:140px}.container{padding-inline:20px}.site-nav{align-items:flex-start;flex-direction:column;gap:15px;padding-top:14px;padding-bottom:14px}.nav-links{gap:8px 22px}.section{padding:44px 0}.task-grid,.organisers{grid-template-columns:1fr}.task-card,.data-note{padding:23px}.data-note{gap:16px}.script-card{padding:22px}.status-list div{flex-direction:column;gap:4px}.status-list dd{text-align:left}.register-cta .btn.register{width:100%;justify-content:center}.baselines th,.baselines td{padding:9px 10px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn.register-hero{animation:none}}
   </style>
 </head>
 <body id="top">
@@ -95,6 +124,7 @@
     </a>
     <ul class="nav-links">
       <li><a href="#task">The task</a></li>
+      <li><a href="#data">Data and evaluation</a></li>
       <li><a href="#participate">Participation</a></li>
       <li><a href="#organisers">Organisers</a></li>
       <li><a href="../abjad2027.html#tasks">Workshop ↗</a></li>
@@ -109,9 +139,10 @@
         <p class="eyebrow">AbjadNLP 2027 · Shared Task 03</p>
         <h1 id="task-title">AbjadTranslit <span>2027</span></h1>
         <p class="hero-subtitle">Arabic–Latin cross-script transliteration</p>
-        <p class="hero-description">Sentence-level conversion between Arabizi and Arabic script using parallel text data.</p>
+        <p class="hero-description">Sentence-level conversion of Moroccan Darija between Arabizi and Arabic script, in two subtasks run as Kaggle competitions.</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#task">Explore the task <span aria-hidden="true">↓</span></a>
+          <a class="btn primary register-hero" href="https://forms.gle/P4byptW1ndvz2upR8" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg> Register now <span aria-hidden="true">↗</span></a>
+          <a class="btn secondary" href="#task">Explore the task <span aria-hidden="true">↓</span></a>
           <a class="btn secondary" href="#participate">Participation details</a>
         </div>
       </div>
@@ -119,14 +150,14 @@
         <h2 id="example-title">One language. Two writing systems.</h2>
         <div class="script-sample">
           <span class="script-label">Arabizi · Latin script</span>
-          <span class="script-text" lang="ar-Latn" dir="ltr">mar7aba bikom</span>
+          <span class="script-text" lang="ar-Latn" dir="ltr">wach 3ndk lasorans?</span>
         </div>
         <div class="script-arrow" aria-label="Transliteration in both directions">⇅</div>
         <div class="script-sample">
           <span class="script-label">Arabic script</span>
-          <span class="script-text arabic" lang="ar" dir="rtl">مرحبا بكم</span>
+          <span class="script-text arabic" lang="ar" dir="rtl">واش عندك لاسورانس؟</span>
         </div>
-        <p class="example-caption">Illustrative example of the two writing systems.</p>
+        <p class="example-caption">“Do you have insurance?” · an example from the development set.</p>
       </div>
     </div>
   </section>
@@ -136,48 +167,98 @@
       <div class="section-head">
         <p class="eyebrow">About the shared task</p>
         <h2 id="task-heading">Connecting Arabizi and Arabic script</h2>
-        <p class="section-lead">AbjadTranslit 2027 focuses on sentence-level transliteration between Arabic written in Latin characters, commonly known as Arabizi, and Arabic script. The task uses parallel text to study conversion in both directions.</p>
+        <p class="section-lead">AbjadTranslit 2027 focuses on sentence-level transliteration of Moroccan Darija (Moroccan Arabic) between Arabic script and Arabizi: Latin letters with digits for sounds that Latin lacks, such as 3&nbsp;=&nbsp;<bdi lang="ar">ع</bdi>, 7&nbsp;=&nbsp;<bdi lang="ar">ح</bdi> and 9&nbsp;=&nbsp;<bdi lang="ar">ق</bdi>. Neither writing system has a standard spelling for Darija. Arabic script usually leaves out short vowels, and Arabizi spellings vary from writer to writer, so the same sentence can be written in many ways.</p>
       </div>
       <div class="task-grid">
         <article class="task-card">
-          <span class="direction">Latin → Arabic</span>
-          <h3>Arabizi to Arabic script</h3>
-          <p>Given a sentence written in Arabizi, produce the corresponding sentence in Arabic script.</p>
+          <span class="direction">Subtask 1 · Arabic → Latin</span>
+          <h3>Arabic script to Arabizi</h3>
+          <p>Given a sentence in Arabic script, produce the same sentence in Arabizi.</p>
+          <a class="task-link" href="https://www.kaggle.com/competitions/abjad-translit-2027-subtask-1-arabic-to-arabizi" target="_blank" rel="noopener noreferrer">Kaggle competition <span aria-hidden="true">↗</span></a>
         </article>
         <article class="task-card">
-          <span class="direction">Arabic → Latin</span>
-          <h3>Arabic script to Arabizi</h3>
-          <p>Given a sentence in Arabic script, produce the corresponding sentence in Arabizi.</p>
+          <span class="direction">Subtask 2 · Latin → Arabic</span>
+          <h3>Arabizi to Arabic script</h3>
+          <p>Given a sentence in Arabizi, produce the same sentence in Arabic script.</p>
+          <a class="task-link" href="https://www.kaggle.com/competitions/abjad-translit-2027-subtask-2-arabizi-to-arabic" target="_blank" rel="noopener noreferrer">Kaggle competition <span aria-hidden="true">↗</span></a>
         </article>
+      </div>
+      <p class="task-note">Teams may enter one subtask or both.</p>
+    </div>
+  </section>
+
+  <section class="section white" id="data" aria-labelledby="data-heading">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Data and evaluation</p>
+        <h2 id="data-heading">Parallel text, sentence by sentence</h2>
+        <p class="section-lead">Both subtasks use the same training data. The data, the full evaluation details and the rules are on each subtask's Kaggle page.</p>
       </div>
       <div class="data-note">
         <span class="marker" aria-hidden="true">↔</span>
         <div>
-          <h3>Parallel text, sentence by sentence</h3>
-          <p>The shared task centres on paired Arabizi and Arabic-script sentences. Dataset access, release details and licensing information will be announced here.</p>
+          <h3>Data</h3>
+          <p>All sentences come from the <a href="https://github.com/darija-open-dataset/dataset" target="_blank" rel="noopener noreferrer">Darija Open Dataset (DODa)</a>, licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC 4.0</a>: use is non-commercial only, with credit to DODa. Each subtask provides 81,076 training sentence pairs, about half with an English translation, 1,000 development pairs with answers, and 1,500 hidden test sentences. No development or test sentence has a copy or near-copy in the training data.</p>
+        </div>
+      </div>
+      <div class="data-note">
+        <span class="marker" aria-hidden="true">%</span>
+        <div>
+          <h3>Evaluation</h3>
+          <p>Submissions are scored with word error rate (WER) on normalised text: the number of words inserted, deleted or replaced to turn the predictions into the references, divided by the number of reference words. Lower is better; 0 is perfect. A word with one wrong letter counts as one wrong word. The public leaderboard scores the development sentences, whose answers are provided; the final ranking uses only the private leaderboard, which scores the hidden test sentences.</p>
+        </div>
+      </div>
+      <div class="data-note">
+        <span class="marker" aria-hidden="true">≈</span>
+        <div>
+          <h3>Baselines</h3>
+          <p>Word error rate of the organisers' baselines on the hidden test sentences, trained on the competition training data:</p>
+          <table class="baselines">
+            <thead><tr><th scope="col">System</th><th scope="col">Subtask 1<br><span>Arabic → Arabizi</span></th><th scope="col">Subtask 2<br><span>Arabizi → Arabic</span></th></tr></thead>
+            <tbody>
+              <tr><th scope="row">ByT5-small, fine-tuned</th><td>0.264</td><td>0.213</td></tr>
+              <tr><th scope="row">Word lookup with character rules</th><td>0.344</td><td>0.258</td></tr>
+              <tr><th scope="row">Copying the input</th><td>1.00</td><td>1.02</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section white" id="participate" aria-labelledby="participation-heading">
+  <section class="section" id="participate" aria-labelledby="participation-heading">
     <div class="container participation-layout">
       <div>
         <p class="eyebrow">Taking part</p>
         <h2 id="participation-heading">Participation details</h2>
-        <p class="section-lead">The task description is available now. Please check this page for data releases, evaluation guidance and participation instructions as they are confirmed.</p>
+        <p class="section-lead">Registration is now open. Shared-task dates will be announced here and on the Kaggle pages.</p>
+        <div class="register-cta">
+          <div><strong><i class="status-dot" aria-hidden="true"></i>Registration is open</strong><span>Sign up your team for ST03 AbjadTranslit using the registration form.</span></div>
+          <a class="btn register" href="https://forms.gle/P4byptW1ndvz2upR8" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg> Register your team <span aria-hidden="true">↗</span></a>
+        </div>
+        <ol class="steps">
+          <li><strong>Register</strong> your team using the <a href="https://forms.gle/P4byptW1ndvz2upR8" target="_blank" rel="noopener noreferrer">registration form</a>.</li>
+          <li><strong>Join</strong> one or both Kaggle competitions and download the data.</li>
+          <li><strong>Submit</strong> predictions for all 2,500 sentences in <code>test.csv</code>, up to five submissions per day.</li>
+          <li><strong>Share</strong> your code and a short system description after the competition, to be ranked.</li>
+        </ol>
+        <div class="rules-note">
+          <h3>Key rules</h3>
+          <p>For transliteration, use only the competition data: no other transliteration datasets, dictionaries, word lists or web resources, and no looking up the test sentences. Pretrained models, including language models, must have fewer than 5 billion parameters in total; models whose size is not public, including models only available through an API, are not allowed. The full rules are on each competition's Rules tab on Kaggle.</p>
+        </div>
         <a class="workshop-link" href="../abjad2027.html">Visit the AbjadNLP 2027 workshop page →</a>
       </div>
       <dl class="status-list">
-        <div><dt>Data access and licensing</dt><dd>To be announced</dd></div>
-        <div><dt>Evaluation protocol and metrics</dt><dd>To be announced</dd></div>
-        <div><dt>Registration and submissions</dt><dd>To be announced</dd></div>
+        <div><dt>Subtasks</dt><dd><a href="https://www.kaggle.com/competitions/abjad-translit-2027-subtask-1-arabic-to-arabizi" target="_blank" rel="noopener noreferrer">Subtask 1: Arabic → Arabizi</a><br><a href="https://www.kaggle.com/competitions/abjad-translit-2027-subtask-2-arabizi-to-arabic" target="_blank" rel="noopener noreferrer">Subtask 2: Arabizi → Arabic</a></dd></div>
+        <div><dt>Data access and licensing</dt><dd>On Kaggle; CC BY-NC 4.0, derived from DODa</dd></div>
+        <div><dt>Evaluation</dt><dd>Word error rate on normalised text (lower is better)</dd></div>
+        <div><dt>Registration and submissions</dt><dd>Registration open via the <a href="https://forms.gle/P4byptW1ndvz2upR8" target="_blank" rel="noopener noreferrer">registration form</a>; submissions through Kaggle</dd></div>
         <div><dt>Shared-task dates</dt><dd>To be announced</dd></div>
       </dl>
     </div>
   </section>
 
-  <section class="section" id="organisers" aria-labelledby="organisers-heading">
+  <section class="section white" id="organisers" aria-labelledby="organisers-heading">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">The team</p>
